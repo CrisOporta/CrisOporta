@@ -1,114 +1,100 @@
-<h2 align="left">Hi 👋! My name is Cristian Oporta</h2>
+<!-- Header Banner (nativo en GitHub, 0 dependencias externas) -->
+<div align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Cristian Oporta — Founder & Lead Software Architect @ COMCApps" />
+</div>
 
-<p>I'm a passionate Software Developer, from Nicaragua 😎.</p>
-<p>I'm so excited to learn more technologies and gain everything this field has to offer!</p>
+<br />
 
-###
+<p align="center">
+  <a href="https://www.linkedin.com/in/crisoporta" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/CrisOporta" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.facebook.com/CrisOporta26" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://www.instagram.com/comcapps" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.tiktok.com/@comcapps" target="_blank">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
+  </a>
+  <a href="https://comcapps.com" target="_blank">
+    <img src="https://img.shields.io/badge/COMCApps-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="COMCApps" />
+  </a>
+</p>
 
-<h2 align="left">Visitor Count 🕒</h2>
-<img src="https://profile-counter.glitch.me/crisoporta/count.svg" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=CrisOporta&label=Visitas%20al%20perfil&color=7c3aed&style=flat-square" alt="Visitas al perfil" />
+  <img src="https://img.shields.io/github/followers/CrisOporta?label=Seguidores&style=flat-square&color=7c3aed" alt="Seguidores" />
+  <img src="https://img.shields.io/github/stars/CrisOporta?affiliations=OWNER&label=Estrellas&style=flat-square&color=7c3aed" alt="Estrellas" />
+</p>
 
-###
+---
+
+### Sobre mí
+
+Soy **Cristian José Oporta Cajina**, **Founder & Lead Software Architect en [COMCApps](https://comcapps.com)** desde Nicaragua.
+
+Ingeniero de software con más de **4 años de experiencia** diseñando, arquitectando y llevando a producción aplicaciones web, apps móviles multiplataforma, APIs empresariales y soluciones con Inteligencia Artificial. Me enfoco en escribir código limpio, seguro y mantenible que resuelva problemas reales de negocio con alto impacto.
+
+---
+
+### Lo que construyo y puedo hacer por tu equipo o negocio
+
+| Área | Capacidades y Enfoque |
+| :--- | :--- |
+| **Arquitectura Backend & APIs** | Diseño de APIs REST escalables y seguras en **C# / ASP.NET Core (.NET 8/9/10)** y **Python / FastAPI**, autenticación JWT con rotación de Refresh Tokens, control de roles (RBAC), arquitectura multi-tenant, versionado, auditoría y tiempo real con **SignalR / WebSockets**. |
+| **Aplicaciones Web Modernas** | Interfaces rápidas, accesibles y responsivas en **React 19 + TypeScript + Tailwind CSS**, dashboards interactivos, paneles administrativos a medida, constructores visuales y arquitecturas limpias orientadas a features. |
+| **Apps Móviles (iOS & Android)** | Aplicaciones nativas multiplataforma fluidas en **Flutter & Dart**, manejo de estado reactivo, notificaciones push (**Firebase FCM**), mapas, sincronización offline, pagos integrados y publicación en tiendas. |
+| **Sistemas Empresariales & SaaS** | Plataformas completas de gestión comercial (**POS**, **ERP**, inventario, facturación, caja, cartera de préstamos, suscripciones y portales multi-sucursal) listas para operar con alta disponibilidad. |
+| **IA & Automatización** | Integración práctica de **LLMs (OpenAI / Gemini)**, visión computacional y extracción documental **OCR**, asistentes con contexto empresarial y automatización de flujos de negocio con **Python** y **n8n**. |
+| **Cloud, Datos & DevOps** | Modelado y optimización en **PostgreSQL**, **SQL Server**, **MySQL** y **Redis**; almacenamiento en **Cloudflare R2 / AWS S3**; despliegues productivos con **Docker**, **Dokploy**, pipelines **CI/CD**, **AWS, Azure** y servidores autoalojados. |
+
+---
+
+### Stack Tecnológico
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=crisoporta&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=crisoporta&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+
+**Backend & APIs**  
+<img src="https://skillicons.dev/icons?i=cs,dotnet,python,fastapi,nodejs,graphql&theme=dark" alt="Backend" />
+
+**Frontend & Mobile**  
+<img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,flutter,dart,html,css&theme=dark" alt="Frontend y Mobile" />
+
+**Bases de Datos, Cloud & DevOps**  
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,firebase,docker,aws,azure,cloudflare,linux,githubactions,git&theme=dark" alt="Databases y Cloud" />
+
+**Infraestructura Self-Hosted & Automatización**  
+<p>
+  <img src="https://img.shields.io/badge/Dokploy-0F172A?style=for-the-badge&logo=dokploy&logoColor=white" alt="Dokploy" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Cloudflare_R2-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare R2" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+</p>
+
 </div>
 
+---
 
-<h2 align="left">My Experience</h2>
+### Estadísticas Reales de GitHub
 
-###
-
-
-<img align="right" height="150" src="https://omnilogic.com.br/midia/OMNI-cerebro.gif"  />
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="30" alt="azure logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="30" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" height="30" alt="dot-net logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="30" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" height="30" alt="jquery logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="30" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nuget/nuget-original.svg" height="30" alt="nuget logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="30" alt="sqlite logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" height="30" alt="trello logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="30" alt="visualstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/yarn/yarn-original.svg" height="30" alt="yarn logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="30" alt="dart logo"  />
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=CrisOporta&show_icons=true&include_all_commits=true&count_private=true&locale=es&theme=tokyonight&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=e5e7eb&hide_border=true" alt="Estadísticas de GitHub de CrisOporta" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CrisOporta&layout=compact&langs_count=8&locale=es&theme=tokyonight&bg_color=0d1117&title_color=a78bfa&text_color=e5e7eb&hide_border=true" alt="Lenguajes más usados por CrisOporta" />
 </div>
 
-###
 <br />
-<div align="left">
-  <a href="https://www.linkedin.com/in/crisoporta/" target="_blank"> <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  /></a>
-  <a href="https://www.facebook.com/CristianOportaProfile/" target="_blank"><img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="facebook logo"  /></a>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=CrisOporta&theme=tokyonight&background=0d1117&ring=8b5cf6&fire=a78bfa&currStreakLabel=a78bfa&hide_border=true&locale=es" alt="Racha de contribuciones de CrisOporta" />
 </div>
 
-###
+<br />
 
-- 🔭 I’m currently working on my own projects
-- 🌱 I’m currently learning .NET 
-- 👯 I’m looking to collaborate on Microsoft 
-- 📫 How to reach me: crisoporta@outlook.com
-- ⚡ Fun fact: Keep learning
-
-<!--
-**CrisOporta/CrisOporta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=CrisOporta&bg_color=0d1117&color=e5e7eb&line=8b5cf6&point=a78bfa&area=true&area_color=7c3aed&hide_border=true" alt="Gráfico de actividad de CrisOporta" />
+</div>
